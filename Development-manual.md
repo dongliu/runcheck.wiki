@@ -10,3 +10,7 @@ The other application logs is via [bunyan](https://github.com/trentm/node-bunyan
 ## Debug
 
 For debugging, use the [debug](https://github.com/visionmedia/debug) for lines with different subjects and milliseconds diffs.  
+
+# Test
+
+All tests go to the `test` directory. We use [mocha](https://mochajs.org/) to do testing.  
